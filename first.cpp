@@ -1,6 +1,12 @@
 #include <iostream>
 using namespace std;
-
+class cal
+{
+    void func1()
+    {
+        cout<<"Git";
+    }
+};
 int main() {
     char op;
     double num1, num2;
